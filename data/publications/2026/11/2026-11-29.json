@@ -4,7 +4,7 @@
   "date": "2026-11-29",
   "timezone": "Asia/Seoul",
   "createdAt": "2026-11-28T20:41:13.958Z",
-  "updatedAt": "2026-11-29T05:59:34.573Z",
+  "updatedAt": "2026-11-29T06:01:41.978Z",
   "popularityFallback": null,
   "candidates": [
     {
@@ -8261,7 +8261,7 @@
     "issue": {
       "publicationKey": "diem:2026-11-29:issue:daily-2026-11-29-1500-issue-lotto-prediction-scam",
       "category": "issue",
-      "status": "planned",
+      "status": "ready",
       "candidate": {
         "title": "\"로또 당첨 예상번호 알려준다\"…500만원짜리 예측 상품의 실체",
         "url": "https://www.hankyung.com/article/2026112966477",
@@ -8562,13 +8562,23 @@
           "assessedAt": "2026-11-29T15:00:00+09:00"
         }
       },
-      "audio": null,
+      "audio": {
+        "mode": "track",
+        "trackId": "pixabay-mickeyscat-moment-of-peace-mickeyscat-554494",
+        "mood": "serious",
+        "title": "Moment of Peace",
+        "license": "Pixabay Content License",
+        "source": "https://pixabay.com/music/solo-piano-moment-of-peace-mickeyscat-554494/",
+        "sha256": "2cbc249e7f038abbca64a6d849c0c37c29d132b2088171b715c0055d5339cfed",
+        "reason": "0 recent uses; least-used rotation",
+        "fallback": false
+      },
       "reel": {
-        "status": "planned",
+        "status": "ready",
         "attempts": 0,
         "externalId": null,
         "error": null,
-        "updatedAt": null
+        "updatedAt": "2026-11-29T06:01:33.889Z"
       },
       "story": {
         "status": "planned",
@@ -8724,9 +8734,40 @@
         "qualityIncident": null
       },
       "generation": {
-        "status": "staged",
+        "status": "prepared",
         "attempts": 0,
-        "updatedAt": "2026-11-29T05:59:34.562Z"
+        "updatedAt": "2026-11-29T06:01:33.889Z"
+      },
+      "creativeReview": {
+        "ok": true,
+        "selectedId": "rendered-cover",
+        "reason": "The image is a rendered cover that clearly displays the headline '51억1000여만원 로또 예측 사기 징역 7년 실형' (5.1 billion won lottery prediction scam, 7-year prison sentence). The background features a lottery ticket, which is directly relevant to the subject of the article (lottery scam). Although the ticket appears to be a US 'Mega Millions' ticket, it serves as a generic illustrative asset for the concept of a lottery, which is acceptable for a contextual illustration in a news cover.",
+        "evaluations": [
+          {
+            "id": "rendered-cover",
+            "relevant": true,
+            "countryMismatch": false,
+            "foreignPoliticalSymbol": false,
+            "unrelatedPerson": false,
+            "reason": "The cover text matches the editorial title perfectly. The background image of a lottery ticket is thematically appropriate for a story about a lottery scam, even if it is a generic or foreign ticket design used for illustration."
+          }
+        ],
+        "model": "qwen/qwen3.8-27b",
+        "reviewedArtifactSha256": "57968811d73302c0c63b4e9d1e76d293d513e96f7d8086ed975d785a0eddb816",
+        "sourceSha256": "57b55d7aeb8793288070839985357083ec930ea0eb42adaaaa8b562d5ccf20a3",
+        "briefSha256": "fd7e4d2451ad237a493e643d1714f15dc2472b26b9c67e38989054fc637c9ea5",
+        "audioReview": "deterministic_mood_and_track_metadata_only",
+        "reviewedAt": "2026-11-29T06:01:39.337Z",
+        "reviewedReelSha256": "613ed6673d316cccab0afbfe6bd806395466f7592a6a8c34ca72e43c3664f317"
+      },
+      "artifacts": {
+        "coverPath": ".diem-cache/2026-11-29/issue/issue-cover.png",
+        "coverSha256": "57968811d73302c0c63b4e9d1e76d293d513e96f7d8086ed975d785a0eddb816",
+        "scenePaths": [],
+        "cardPaths": [],
+        "reelPath": ".diem-cache/2026-11-29/issue/issue-reel.mp4",
+        "reelSha256": "613ed6673d316cccab0afbfe6bd806395466f7592a6a8c34ca72e43c3664f317",
+        "temporary": true
       }
     }
   },
