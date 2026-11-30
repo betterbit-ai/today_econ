@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "timezone": "Asia/Seoul",
   "createdAt": "2026-11-29T21:03:25.285Z",
-  "updatedAt": "2026-11-30T08:00:49.392Z",
+  "updatedAt": "2026-11-30T08:02:16.001Z",
   "popularityFallback": null,
   "candidates": [
     {
@@ -5189,7 +5189,7 @@
     "economy": {
       "publicationKey": "diem:2026-11-30:economy:daily-2026-11-30-1700-economy-daangn-jeonse-direct",
       "category": "economy",
-      "status": "planned",
+      "status": "ready",
       "candidate": {
         "title": "\"8억 전셋집 당근합니다\"…집주인들 직접 나선 이유 [시장톡]",
         "url": "https://www.hankyung.com/article/2026112739806",
@@ -5471,13 +5471,23 @@
           "assessedAt": "2026-11-30T17:00:00+09:00"
         }
       },
-      "audio": null,
+      "audio": {
+        "mode": "track",
+        "trackId": "mixkit-serene-view-443",
+        "mood": "serious",
+        "title": "Serene View",
+        "license": "Mixkit Stock Music Free License",
+        "source": "https://assets.mixkit.co/music/download/mixkit-serene-view-443.mp3",
+        "sha256": "93baae1bea4748b0a36d8a8b2d2af1c9391d3abb5e18f2bff270ea91d9a0fd31",
+        "reason": "0 recent uses; least-used rotation",
+        "fallback": false
+      },
       "reel": {
-        "status": "planned",
+        "status": "ready",
         "attempts": 0,
         "externalId": null,
         "error": null,
-        "updatedAt": null
+        "updatedAt": "2026-11-30T08:02:09.631Z"
       },
       "story": {
         "status": "planned",
@@ -5613,9 +5623,40 @@
         "qualityIncident": null
       },
       "generation": {
-        "status": "staged",
+        "status": "prepared",
         "attempts": 0,
-        "updatedAt": "2026-11-30T08:00:49.373Z"
+        "updatedAt": "2026-11-30T08:02:09.631Z"
+      },
+      "creativeReview": {
+        "ok": true,
+        "selectedId": "rendered-cover",
+        "reason": "The rendered cover displays the correct headline ('8억 전셋집 당근에 올렸다 집주인 직거래') and features a background image of a residential apartment complex. This setting is directly relevant to the article's subject of a high-value jeonse (lease) property being listed for direct sale, serving as an appropriate contextual illustration without misleading the reader.",
+        "evaluations": [
+          {
+            "id": "rendered-cover",
+            "relevant": true,
+            "countryMismatch": false,
+            "foreignPoliticalSymbol": false,
+            "unrelatedPerson": false,
+            "reason": "The image shows a residential building, which aligns with the real estate subject matter. The text overlay matches the editorial title perfectly."
+          }
+        ],
+        "model": "qwen/qwen3.8-27b",
+        "reviewedArtifactSha256": "ad47497439d57a79d040d23abb84769a3f859c025364b2b83fdf26935f593699",
+        "sourceSha256": "b3b2b2803a564e5431b7f66e14a3fd79fd5ef7250cbfee3c094a643f8274cd4d",
+        "briefSha256": "b845b6d1ba705c555e6de719fb0b28f17fab79aeceec6a5f409c40233f1c593d",
+        "audioReview": "deterministic_mood_and_track_metadata_only",
+        "reviewedAt": "2026-11-30T08:02:13.488Z",
+        "reviewedReelSha256": "0b16f540b45a5fabca8c2f0e5820651168ad53d7dd4073f88e8f5f07672e44ca"
+      },
+      "artifacts": {
+        "coverPath": ".diem-cache/2026-11-30/economy/economy-cover.png",
+        "coverSha256": "ad47497439d57a79d040d23abb84769a3f859c025364b2b83fdf26935f593699",
+        "scenePaths": [],
+        "cardPaths": [],
+        "reelPath": ".diem-cache/2026-11-30/economy/economy-reel.mp4",
+        "reelSha256": "0b16f540b45a5fabca8c2f0e5820651168ad53d7dd4073f88e8f5f07672e44ca",
+        "temporary": true
       }
     },
     "issue": {
