@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "timezone": "Asia/Seoul",
   "createdAt": "2026-11-29T21:03:25.285Z",
-  "updatedAt": "2026-11-30T11:00:46.629Z",
+  "updatedAt": "2026-11-30T11:02:27.922Z",
   "popularityFallback": null,
   "candidates": [
     {
@@ -6196,7 +6196,7 @@
     "economy": {
       "publicationKey": "diem:2026-11-30:economy:daily-2026-11-30-2000-economy-robot-stocks-rally",
       "category": "economy",
-      "status": "planned",
+      "status": "ready",
       "candidate": {
         "title": "1주일 새 30% 급등…中 때린 초강수에 기대감 폭발한 종목",
         "url": "https://www.hankyung.com/article/2026113098111",
@@ -6468,13 +6468,23 @@
           "assessedAt": "2026-11-30T20:00:00+09:00"
         }
       },
-      "audio": null,
+      "audio": {
+        "mode": "track",
+        "trackId": "pixabay-mickeyscat-moment-of-peace-mickeyscat-554494",
+        "mood": "serious",
+        "title": "Moment of Peace",
+        "license": "Pixabay Content License",
+        "source": "https://pixabay.com/music/solo-piano-moment-of-peace-mickeyscat-554494/",
+        "sha256": "2cbc249e7f038abbca64a6d849c0c37c29d132b2088171b715c0055d5339cfed",
+        "reason": "0 recent uses; least-used rotation",
+        "fallback": false
+      },
       "reel": {
-        "status": "planned",
+        "status": "ready",
         "attempts": 0,
         "externalId": null,
         "error": null,
-        "updatedAt": null
+        "updatedAt": "2026-11-30T11:02:21.413Z"
       },
       "story": {
         "status": "planned",
@@ -6597,9 +6607,40 @@
         "qualityIncident": null
       },
       "generation": {
-        "status": "staged",
+        "status": "prepared",
         "attempts": 0,
-        "updatedAt": "2026-11-30T11:00:46.617Z"
+        "updatedAt": "2026-11-30T11:02:21.413Z"
+      },
+      "creativeReview": {
+        "ok": true,
+        "selectedId": "rendered-cover",
+        "reason": "The image features a humanoid robot, which directly corresponds to the article's subject of 'robot stocks' and the specific mention of Samsung and Hyundai preparing to deploy humanoid robots in production lines. The rendered headline '46% 수익률 로봇주 계절 다시 돌아왔다' (46% return, robot stock season is back) is clearly visible and matches the editorial title and summary. The visual serves as an appropriate contextual illustration for the financial news story.",
+        "evaluations": [
+          {
+            "id": "rendered-cover",
+            "relevant": true,
+            "countryMismatch": false,
+            "foreignPoliticalSymbol": false,
+            "unrelatedPerson": false,
+            "reason": "The image depicts a humanoid robot, which is the central subject of the article regarding the rise in robot stocks. The text on the cover accurately reflects the article's headline and key data points."
+          }
+        ],
+        "model": "qwen/qwen3.8-27b",
+        "reviewedArtifactSha256": "a504f16c943950c5ed7457505d0194bf7fd6eee2d37c83d080a2184a904b9757",
+        "sourceSha256": "196c8f1674994e8a9fd076071c3ea0b8e6c83c8801763d71f55ade7f6c6469e6",
+        "briefSha256": "528130020cab033a7224526c122d52ca948ead7531951146f016b4f9422cb635",
+        "audioReview": "deterministic_mood_and_track_metadata_only",
+        "reviewedAt": "2026-11-30T11:02:25.850Z",
+        "reviewedReelSha256": "0d1981b37eb35d75538bce4236e10460a324440593878c6baf41e4eed2862e59"
+      },
+      "artifacts": {
+        "coverPath": ".diem-cache/2026-11-30/economy/economy-cover.png",
+        "coverSha256": "a504f16c943950c5ed7457505d0194bf7fd6eee2d37c83d080a2184a904b9757",
+        "scenePaths": [],
+        "cardPaths": [],
+        "reelPath": ".diem-cache/2026-11-30/economy/economy-reel.mp4",
+        "reelSha256": "0d1981b37eb35d75538bce4236e10460a324440593878c6baf41e4eed2862e59",
+        "temporary": true
       }
     },
     "issue": {
