@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "timezone": "Asia/Seoul",
   "createdAt": "2026-11-29T21:03:25.285Z",
-  "updatedAt": "2026-11-30T10:00:00.816Z",
+  "updatedAt": "2026-11-30T10:01:34.548Z",
   "popularityFallback": null,
   "candidates": [
     {
@@ -5690,7 +5690,7 @@
     "economy": {
       "publicationKey": "diem:2026-11-30:economy:daily-2026-11-30-1900-economy-anthropic-donghae-dc",
       "category": "economy",
-      "status": "planned",
+      "status": "ready",
       "candidate": {
         "title": "[단독] \"전기 남아돌아 골치였는데\"…강원도 찾은 '큰손' 정체",
         "url": "https://www.hankyung.com/article/2026113099451",
@@ -5974,13 +5974,23 @@
           "assessedAt": "2026-11-30T19:00:00+09:00"
         }
       },
-      "audio": null,
+      "audio": {
+        "mode": "track",
+        "trackId": "mixkit-serene-view-443",
+        "mood": "serious",
+        "title": "Serene View",
+        "license": "Mixkit Stock Music Free License",
+        "source": "https://assets.mixkit.co/music/download/mixkit-serene-view-443.mp3",
+        "sha256": "93baae1bea4748b0a36d8a8b2d2af1c9391d3abb5e18f2bff270ea91d9a0fd31",
+        "reason": "0 recent uses; least-used rotation",
+        "fallback": false
+      },
       "reel": {
-        "status": "planned",
+        "status": "ready",
         "attempts": 0,
         "externalId": null,
         "error": null,
-        "updatedAt": null
+        "updatedAt": "2026-11-30T10:01:29.093Z"
       },
       "story": {
         "status": "planned",
@@ -6119,9 +6129,40 @@
         "qualityIncident": null
       },
       "generation": {
-        "status": "staged",
+        "status": "prepared",
         "attempts": 0,
-        "updatedAt": "2026-11-30T10:00:00.803Z"
+        "updatedAt": "2026-11-30T10:01:29.093Z"
+      },
+      "creativeReview": {
+        "ok": true,
+        "selectedId": "rendered-cover",
+        "reason": "The image is a rendered news cover that accurately depicts a data center server room, which directly supports the article's subject of a 1.5 trillion won AI data center. The headline text on the cover matches the editorial title and summary, and the visual context is appropriate for the story.",
+        "evaluations": [
+          {
+            "id": "rendered-cover",
+            "relevant": true,
+            "countryMismatch": false,
+            "foreignPoliticalSymbol": false,
+            "unrelatedPerson": false,
+            "reason": "The visual of a server room is a standard and accurate representation of a data center, matching the '15조 데이터센터' (1.5 trillion data center) headline. The text is legible and consistent with the provided editorial title."
+          }
+        ],
+        "model": "qwen/qwen3.8-27b",
+        "reviewedArtifactSha256": "e9cde87fba36abc62fb8c04661fc7d84adf1cb37d53518d9cbcde8450b250310",
+        "sourceSha256": "4541f1c39e83ddf0f9f94eb1964a353c721938b31d5d36a5164496b2894c7bf7",
+        "briefSha256": "8fb336428b00e372809ea3cb6ad06519e58b2f04ef26f150c1b9fff4c299745f",
+        "audioReview": "deterministic_mood_and_track_metadata_only",
+        "reviewedAt": "2026-11-30T10:01:32.436Z",
+        "reviewedReelSha256": "b4ee65d53ca04c45514884f32af6a7055325b544532b9d4521ce58468afdbb49"
+      },
+      "artifacts": {
+        "coverPath": ".diem-cache/2026-11-30/economy/economy-cover.png",
+        "coverSha256": "e9cde87fba36abc62fb8c04661fc7d84adf1cb37d53518d9cbcde8450b250310",
+        "scenePaths": [],
+        "cardPaths": [],
+        "reelPath": ".diem-cache/2026-11-30/economy/economy-reel.mp4",
+        "reelSha256": "b4ee65d53ca04c45514884f32af6a7055325b544532b9d4521ce58468afdbb49",
+        "temporary": true
       }
     },
     "issue": {
