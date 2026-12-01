@@ -1,58 +1,58 @@
 # DIEM 지속 성과 리포트
 
 - 상태: ready
-- 발행 원장 Reel: 380편
-- 생성 시각: 2026-11-30T14:56:01.769Z
+- 발행 원장 Reel: 383편
+- 생성 시각: 2026-12-01T06:27:25.010Z
 - 원칙: 24h, 72h, 7d 지표를 섞지 않고 reach를 대표 성과로 고정하며 feature schema v3 카테고리별 10편, 특성별 5편 이상에서만 패턴을 학습합니다.
 - 최종 목표 판정: not_achieved
 
 ## 24h
-- economy: 표본 129편 · reach 중앙값 148 · 시청 비율 50.85% · 공유율 0% · 저장률 0%
+- economy: 표본 130편 · reach 중앙값 147.5 · 시청 비율 50.87% · 공유율 0% · 저장률 0%
   - 반복 후보: 비거주1주택 / 징벌과세 결정(48,589), 공무원 / 광고 사과(2,549), 백악관 경고 / 중국 환적 우려(1,584), 외국인 난투극 / 경찰 체포·추적(1,430), 미국 관세 압박 / 한국 대응(1,380)
   - 특성 신호: reader_need:household_cost insufficient_data×2.19, event:analyst_target_cut insufficient_data×1.09, reader_need:money insufficient_data×1.09, reader_need:invest insufficient_data×1.07, event:brand_partnership_race insufficient_data×1.06, event:government_policy insufficient_data×1.05, reader_need:spending insufficient_data×1.05, event:ipo insufficient_data×1
-- issue: 표본 139편 · reach 중앙값 191 · 시청 비율 51.45% · 공유율 0% · 저장률 0%
+- issue: 표본 140편 · reach 중앙값 184 · 시청 비율 51.37% · 공유율 0% · 저장률 0%
   - 반복 후보: 리트 만점자 / 사망 당일 / 자취방 들러(23,000), 주진우 증언 / 우원식표결지연(12,743), 선관위 / 서울시장 소청 기각(4,775), 북 미사일 발사 / 김여정 조롱(3,258), 한동훈 흉기 / 징역 1년 확정(2,700)
   - 부진 후보: 이재명 대통령 / 검찰개혁 발언(20), 모기 활동 / 주의 권고(22), 박선원 공개 / 공익제보자 위반(29), 지뢰조사 지연 / 정치 대립(34), 송지은 눈물 / 새롭게하소서(36)
-  - 특성 신호: reader_need:market insufficient_data×8.81, reader_need:housing insufficient_data×4.9, company_event insufficient_data×1.1, reader_need:policy insufficient_data×1, reader_need:work insufficient_data×1, household_money insufficient_data×0.96
+  - 특성 신호: reader_need:market insufficient_data×8.78, reader_need:housing insufficient_data×4.88, company_event insufficient_data×1.09, reader_need:policy insufficient_data×1, reader_need:work insufficient_data×0.99, household_money insufficient_data×0.95
 - 정시 비교에서 제외한 늦은 백필: 106편
-- 포맷 코호트: unknown 161편/reach 192 · flash 102편/reach 131.5 · explain 5편/reach 191
-- 이미지 코호트: web 108편/reach 152 · other 15편/reach 1,105 · library 145편/reach 152
-- 전략 코호트: legacy 184편 · discovery-funnel-v3 84편
+- 포맷 코호트: unknown 161편/reach 192 · flash 104편/reach 131.5 · explain 5편/reach 191
+- 이미지 코호트: web 110편/reach 151 · other 15편/reach 1,105 · library 145편/reach 152
+- 전략 코호트: legacy 184편 · discovery-funnel-v3 86편
 
 ## 72h
-- economy: 표본 138편 · reach 중앙값 150.5 · 시청 비율 46.02% · 공유율 0% · 저장률 0%
+- economy: 표본 139편 · reach 중앙값 150 · 시청 비율 46.17% · 공유율 0% · 저장률 0%
   - 반복 후보: 이재명 / ISA 개편 중단(398,437), 비거주1주택 / 징벌과세 결정(82,113), 공무원 / 광고 사과(2,693), 보유세 개편 / 결정(1,628), 백악관 경고 / 중국 환적 우려(1,601)
-  - 특성 신호: reader_need:household_cost insufficient_data×2.39, event:analyst_target_cut insufficient_data×1.16, reader_need:money insufficient_data×1.13, event:brand_partnership_race insufficient_data×1.11, event:government_policy insufficient_data×1.07, reader_need:spending insufficient_data×1.07, event:ipo insufficient_data×1.05, event:semiconductor insufficient_data×0.99
+  - 특성 신호: reader_need:household_cost insufficient_data×2.37, event:analyst_target_cut insufficient_data×1.14, reader_need:money insufficient_data×1.12, event:brand_partnership_race insufficient_data×1.09, reader_need:work insufficient_data×1.07, event:government_policy insufficient_data×1.05, reader_need:spending insufficient_data×1.05, event:ipo insufficient_data×1.04
 - issue: 표본 136편 · reach 중앙값 214 · 시청 비율 56.05% · 공유율 0% · 저장률 0%
   - 반복 후보: 리트 만점자 / 사망 당일 / 자취방 들러(23,937), 주진우 증언 / 우원식표결지연(17,190), 바이든 암 / 전이 확인(13,132), 선관위 / 서울시장 소청 기각(4,869), 북 미사일 발사 / 김여정 조롱(3,277)
   - 부진 후보: 이재명 대통령 / 검찰개혁 발언(23), 모기 활동 / 주의 권고(24), 박선원 공개 / 공익제보자 위반(33), 배현진 비판 / 이재명 물(39), 송지은 눈물 / 새롭게하소서(42)
   - 특성 신호: reader_need:market insufficient_data×8.16, reader_need:housing insufficient_data×4.57, reader_need:work insufficient_data×1.03, work_life insufficient_data×1.03, reader_need:policy insufficient_data×0.94, household_money insufficient_data×0.91
 - 정시 비교에서 제외한 늦은 백필: 88편
-- 포맷 코호트: unknown 172편/reach 228.5 · flash 90편/reach 135.5 · explain 5편/reach 200 · cards 7편/reach 108
-- 이미지 코호트: web 110편/reach 173 · other 25편/reach 1,090 · library 139편/reach 159
-- 전략 코호트: legacy 193편 · discovery-funnel-v3 81편
+- 포맷 코호트: unknown 172편/reach 228.5 · flash 91편/reach 136 · explain 5편/reach 200 · cards 7편/reach 108
+- 이미지 코호트: web 111편/reach 170 · other 25편/reach 1,090 · library 139편/reach 159
+- 전략 코호트: legacy 193편 · discovery-funnel-v3 82편
 
 ## 7d
-- economy: 표본 134편 · reach 중앙값 160.5 · 시청 비율 42.7% · 공유율 0% · 저장률 0%
+- economy: 표본 140편 · reach 중앙값 156.5 · 시청 비율 46.1% · 공유율 0% · 저장률 0%
   - 반복 후보: 이재명 / ISA 개편 중단(400,265), 비거주1주택 / 징벌과세 결정(89,043), 이재명 대통령 / 휴가 권고(66,348), 공무원 / 광고 사과(2,711), 청년 퇴사 / 실업급여 추진(2,659)
-  - 특성 신호: reader_need:household_cost insufficient_data×2.45, event:housing_policy insufficient_data×1.03, event:ipo insufficient_data×1.03, reader_need:income insufficient_data×0.98, event:semiconductor insufficient_data×0.97, event:political_statement insufficient_data×0.96, event:interest_rate insufficient_data×0.95, reader_need:credit insufficient_data×0.93
-- issue: 표본 147편 · reach 중앙값 280 · 시청 비율 49.17% · 공유율 0% · 저장률 0%
+  - 특성 신호: reader_need:household_cost insufficient_data×2.43, event:brand_partnership_race insufficient_data×1.17, event:semiconductor insufficient_data×1.02, event:housing_policy insufficient_data×1.02, event:ipo insufficient_data×1.02, event:corporate_warning insufficient_data×1, event:credit_risk insufficient_data×0.98, reader_need:income insufficient_data×0.97
+- issue: 표본 148편 · reach 중앙값 271.5 · 시청 비율 49.63% · 공유율 0% · 저장률 0%
   - 반복 후보: 리트 만점자 / 사망 당일 / 자취방 들러(23,960), 주진우 증언 / 우원식표결지연(20,059), 바이든 암 / 전이 확인(13,276), 국방부 / 1군단장 직무배제(12,776), 태풍 돌핀 / 한반도 영향예상(7,294)
   - 부진 후보: 모기 활동 / 주의 권고(25), 이재명 대통령 / 검찰개혁 발언(28), 박선원 공개 / 공익제보자 위반(33), 배현진 비판 / 이재명 물(41), 송지은 눈물 / 새롭게하소서(47)
-  - 특성 신호: reader_need:market insufficient_data×7.97, reader_need:housing insufficient_data×4.46, household_money insufficient_data×0.89, work_life insufficient_data×0.86
+  - 특성 신호: reader_need:market insufficient_data×8.09, reader_need:housing insufficient_data×4.52, reader_need:policy insufficient_data×0.94, household_money insufficient_data×0.9, work_life insufficient_data×0.87
 - 정시 비교에서 제외한 늦은 백필: 43편
-- 포맷 코호트: unknown 198편/reach 289.5 · flash 73편/reach 139 · explain 3편/reach 1,122 · cards 7편/reach 113
-- 이미지 코호트: other 29편/reach 1,114 · web 110편/reach 614 · library 142편/reach 159
-- 전략 코호트: legacy 217편 · discovery-funnel-v3 64편
+- 포맷 코호트: unknown 198편/reach 289.5 · flash 80편/reach 138 · explain 3편/reach 1,122 · cards 7편/reach 113
+- 이미지 코호트: other 29편/reach 1,114 · web 117편/reach 485 · library 142편/reach 159
+- 전략 코호트: legacy 217편 · discovery-funnel-v3 71편
 
 ## 이미지·음악 운영
-- 최근 14일 계정 팔로워 순변화: 3 (중복 제거 스냅샷 26개; 게시물별 추정치 합산 금지)
-- 타이포그래피 폴백률: 12.63%
-- 생성 배경 폴백률: 40% · 전체 폴백률: 52.63%
-- 이미지 공급원: diem-generated 152편, pexels 127편, diem-original 48편, wikimedia 41편, unsplash 11편, openverse 1편
-- 최근 7일 폴백률: 2.63% (1/38편, 2026-11-24~2026-11-30)
+- 최근 14일 계정 팔로워 순변화: 3 (중복 제거 스냅샷 27개; 게시물별 추정치 합산 금지)
+- 타이포그래피 폴백률: 12.53%
+- 생성 배경 폴백률: 39.69% · 전체 폴백률: 52.22%
+- 이미지 공급원: diem-generated 152편, pexels 127편, diem-original 48편, wikimedia 44편, unsplash 11편, openverse 1편
+- 최근 7일 폴백률: 2.94% (1/34편, 2026-11-25~2026-12-01)
 - 최근 7일 Vision 실패: context_rejected 1건
-- 음악: 한 트랙이 비민감 Reel의 20.82%를 차지합니다.
+- 음악: 한 트랙이 비민감 Reel의 21.2%를 차지합니다.
 - 음악 판단 원칙: 한 트랙 사용률이 20%를 넘거나 충분한 표본에서 반복 피로가 확인될 때만 음원을 추가합니다.
 - 편집 후보 실패: editorial_generation_failed 213건, image_context_unavailable 182건, unknown 44건
 - 제목 재정제 실패: 53건
