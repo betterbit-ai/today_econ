@@ -1,8 +1,8 @@
 # DIEM 지속 성과 리포트
 
 - 상태: ready
-- 발행 원장 Reel: 394편
-- 생성 시각: 2026-12-04T08:54:56.835Z
+- 발행 원장 Reel: 395편
+- 생성 시각: 2026-12-04T18:48:24.657Z
 - 원칙: 24h, 72h, 7d 지표를 섞지 않고 reach를 대표 성과로 고정하며 feature schema v3 카테고리별 10편, 특성별 5편 이상에서만 패턴을 학습합니다.
 - 최종 목표 판정: not_achieved
 
@@ -33,26 +33,26 @@
 - 전략 코호트: legacy 193편 · discovery-funnel-v3 95편
 
 ## 7d
-- economy: 표본 151편 · reach 중앙값 154 · 시청 비율 45.57% · 공유율 0% · 저장률 0%
+- economy: 표본 152편 · reach 중앙값 154 · 시청 비율 46.1% · 공유율 0% · 저장률 0%
   - 반복 후보: 이재명 / ISA 개편 중단(400,265), 비거주1주택 / 징벌과세 결정(89,043), 이재명 대통령 / 휴가 권고(66,348), 공무원 / 광고 사과(2,711), 청년 퇴사 / 실업급여 추진(2,659)
-  - 특성 신호: reader_need:household_cost insufficient_data×2.41, reader_need:money insufficient_data×1.23, event:analyst_target_cut insufficient_data×1.18, event:brand_partnership_race insufficient_data×1.16, reader_need:invest insufficient_data×1.1, event:government_policy insufficient_data×1.09, reader_need:spending insufficient_data×1.09, event:semiconductor insufficient_data×1.02
+  - 특성 신호: reader_need:household_cost insufficient_data×2.41, event:analyst_target_cut insufficient_data×1.18, event:brand_partnership_race insufficient_data×1.16, reader_need:money insufficient_data×1.16, reader_need:invest insufficient_data×1.1, event:government_policy insufficient_data×1.09, reader_need:spending insufficient_data×1.09, event:semiconductor insufficient_data×1.02
 - issue: 표본 154편 · reach 중앙값 255.5 · 시청 비율 53.25% · 공유율 0% · 저장률 0%
   - 반복 후보: 리트 만점자 / 사망 당일 / 자취방 들러(23,960), 주진우 증언 / 우원식표결지연(20,059), 바이든 암 / 전이 확인(13,276), 국방부 / 1군단장 직무배제(12,776), 태풍 돌핀 / 한반도 영향예상(7,294)
   - 부진 후보: 모기 활동 / 주의 권고(25), 이재명 대통령 / 검찰개혁 발언(28), 박선원 공개 / 공익제보자 위반(33), 배현진 비판 / 이재명 물(41), 송지은 눈물 / 새롭게하소서(47)
   - 특성 신호: reader_need:market insufficient_data×8.2, reader_need:housing insufficient_data×4.58, reader_need:work insufficient_data×0.99, reader_need:policy insufficient_data×0.96, work_life insufficient_data×0.94, household_money insufficient_data×0.91
 - 정시 비교에서 제외한 늦은 백필: 43편
-- 포맷 코호트: unknown 198편/reach 289.5 · flash 97편/reach 136 · explain 3편/reach 1,122 · cards 7편/reach 113
-- 이미지 코호트: other 29편/reach 1,114 · web 134편/reach 341.5 · library 142편/reach 159
-- 전략 코호트: legacy 217편 · discovery-funnel-v3 88편
+- 포맷 코호트: unknown 198편/reach 289.5 · flash 98편/reach 136 · explain 3편/reach 1,122 · cards 7편/reach 113
+- 이미지 코호트: other 29편/reach 1,114 · web 135편/reach 339 · library 142편/reach 159
+- 전략 코호트: legacy 217편 · discovery-funnel-v3 89편
 
 ## 이미지·음악 운영
-- 최근 14일 계정 팔로워 순변화: 3 (중복 제거 스냅샷 27개; 게시물별 추정치 합산 금지)
-- 타이포그래피 폴백률: 12.18%
-- 생성 배경 폴백률: 38.83% · 전체 폴백률: 51.02%
-- 이미지 공급원: diem-generated 153편, pexels 128편, wikimedia 53편, diem-original 48편, unsplash 11편, openverse 1편
-- 최근 7일 폴백률: 7.41% (2/27편, 2026-11-28~2026-12-04)
-- 최근 7일 Vision 실패: budget_exhausted 3건, context_rejected 2건
-- 음악: 한 트랙이 비민감 Reel의 22.16%를 차지합니다.
+- 최근 14일 계정 팔로워 순변화: 2 (중복 제거 스냅샷 27개; 게시물별 추정치 합산 금지)
+- 타이포그래피 폴백률: 12.15%
+- 생성 배경 폴백률: 38.73% · 전체 폴백률: 50.89%
+- 이미지 공급원: diem-generated 153편, pexels 128편, wikimedia 53편, diem-original 48편, unsplash 12편, openverse 1편
+- 최근 7일 폴백률: 3.85% (1/26편, 2026-11-29~2026-12-05)
+- 최근 7일 Vision 실패: budget_exhausted 3건, context_rejected 1건
+- 음악: 한 트랙이 비민감 Reel의 22.11%를 차지합니다.
 - 음악 판단 원칙: 한 트랙 사용률이 20%를 넘거나 충분한 표본에서 반복 피로가 확인될 때만 음원을 추가합니다.
 - 편집 후보 실패: editorial_generation_failed 213건, image_context_unavailable 185건, unknown 44건
 - 제목 재정제 실패: 53건
