@@ -1,33 +1,33 @@
 {
   "schemaVersion": 3,
   "featureSchemaVersion": 3,
-  "generatedAt": "2026-12-05T03:22:31.500Z",
+  "generatedAt": "2026-12-05T12:57:53.697Z",
   "status": "ready",
   "observationRule": "24h, 72h, 7d 지표를 섞지 않고 reach를 대표 성과로 고정하며 feature schema v3 카테고리별 10편, 특성별 5편 이상에서만 패턴을 학습합니다.",
   "publishedCount": 396,
   "basicPublishedCount": 4,
   "operations": {
-    "totalRuns": 869,
+    "totalRuns": 870,
     "noPublishReasons": {
       "no_candidate_passed_hotness_gate": {
-        "count": 154,
-        "share": 35.73
+        "count": 155,
+        "share": 35.88
       },
       "no_candidate_passed_editorial_generation": {
         "count": 110,
-        "share": 25.52
+        "share": 25.46
       },
       "no_candidate_passed_preparation": {
         "count": 102,
-        "share": 23.67
+        "share": 23.61
       },
       "daily_publication_budget_exhausted": {
         "count": 44,
-        "share": 10.21
+        "share": 10.19
       },
       "no_candidate_passed_daily_floor_gates": {
         "count": 18,
-        "share": 4.18
+        "share": 4.17
       },
       "no_candidate_passed_quality_gates": {
         "count": 2,
@@ -59,25 +59,25 @@
   },
   "windows": {
     "24h": {
-      "sampleCount": 281,
+      "sampleCount": 283,
       "excludedLateBackfills": 111,
       "categories": {
         "economy": {
           "status": "ready",
-          "samples": 139,
-          "learningSamples": 54,
+          "samples": 140,
+          "learningSamples": 55,
           "legacyReportOnlySamples": 85,
           "minimumSamples": 10,
           "metrics": {
-            "viewsMedian": 183,
-            "reachMedian": 145,
+            "viewsMedian": 182,
+            "reachMedian": 144.5,
             "savedRateMedian": 0,
             "shareRateMedian": 0,
-            "positiveSaveOrShareRate": 22.3,
-            "utilitySamples": 139,
-            "engagementRateMedian": 2.36,
-            "averageWatchTimeMedian": 3032,
-            "normalizedWatchRatioMedian": 0.51265
+            "positiveSaveOrShareRate": 22.14,
+            "utilitySamples": 140,
+            "engagementRateMedian": 2.355,
+            "averageWatchTimeMedian": 3028,
+            "normalizedWatchRatioMedian": 0.5088
           },
           "winners": [
             {
@@ -263,17 +263,17 @@
               "signal": "insufficient_data"
             },
             {
-              "feature": "reader_need:money",
-              "samples": 3,
-              "reachMedian": 144,
-              "lift": 1.134,
-              "signal": "insufficient_data"
-            },
-            {
               "feature": "event:analyst_target_cut",
               "samples": 1,
               "reachMedian": 139,
               "lift": 1.094,
+              "signal": "insufficient_data"
+            },
+            {
+              "feature": "reader_need:money",
+              "samples": 4,
+              "reachMedian": 138,
+              "lift": 1.087,
               "signal": "insufficient_data"
             },
             {
@@ -326,18 +326,18 @@
               "signal": "neutral"
             },
             {
-              "feature": "market_shock",
-              "samples": 17,
-              "reachMedian": 129,
-              "lift": 1.016,
-              "signal": "neutral"
-            },
-            {
               "feature": "reader_need:asset",
               "samples": 1,
               "reachMedian": 129,
               "lift": 1.016,
               "signal": "insufficient_data"
+            },
+            {
+              "feature": "market_shock",
+              "samples": 18,
+              "reachMedian": 128.5,
+              "lift": 1.012,
+              "signal": "neutral"
             },
             {
               "feature": "public_decision",
@@ -355,7 +355,7 @@
             },
             {
               "feature": "concrete_number",
-              "samples": 53,
+              "samples": 54,
               "reachMedian": 127,
               "lift": 1,
               "signal": "neutral"
@@ -397,9 +397,9 @@
             },
             {
               "feature": "event:general",
-              "samples": 26,
-              "reachMedian": 124.5,
-              "lift": 0.98,
+              "samples": 27,
+              "reachMedian": 124,
+              "lift": 0.976,
               "signal": "neutral"
             },
             {
@@ -411,9 +411,9 @@
             },
             {
               "feature": "company_event",
-              "samples": 15,
-              "reachMedian": 124,
-              "lift": 0.976,
+              "samples": 16,
+              "reachMedian": 123,
+              "lift": 0.969,
               "signal": "neutral"
             },
             {
@@ -424,18 +424,18 @@
               "signal": "insufficient_data"
             },
             {
-              "feature": "macro_indicator",
-              "samples": 7,
-              "reachMedian": 122,
-              "lift": 0.961,
-              "signal": "neutral"
-            },
-            {
               "feature": "event:corporate_warning",
               "samples": 1,
               "reachMedian": 121,
               "lift": 0.953,
               "signal": "insufficient_data"
+            },
+            {
+              "feature": "macro_indicator",
+              "samples": 8,
+              "reachMedian": 120,
+              "lift": 0.945,
+              "signal": "neutral"
             },
             {
               "feature": "event:credit_risk",
@@ -477,20 +477,20 @@
         },
         "issue": {
           "status": "ready",
-          "samples": 142,
-          "learningSamples": 43,
+          "samples": 143,
+          "learningSamples": 44,
           "legacyReportOnlySamples": 99,
           "minimumSamples": 10,
           "metrics": {
             "viewsMedian": 220,
-            "reachMedian": 176.5,
+            "reachMedian": 176,
             "savedRateMedian": 0,
             "shareRateMedian": 0,
-            "positiveSaveOrShareRate": 32.39,
-            "utilitySamples": 142,
-            "engagementRateMedian": 2.5949999999999998,
-            "averageWatchTimeMedian": 3365.5,
-            "normalizedWatchRatioMedian": 0.5075
+            "positiveSaveOrShareRate": 32.17,
+            "utilitySamples": 143,
+            "engagementRateMedian": 2.6,
+            "averageWatchTimeMedian": 3372,
+            "normalizedWatchRatioMedian": 0.5105999999999999
           },
           "winners": [
             {
@@ -862,7 +862,7 @@
             },
             {
               "feature": "concrete_number",
-              "samples": 41,
+              "samples": 42,
               "reachMedian": 129,
               "lift": 1,
               "signal": "neutral"
@@ -896,17 +896,17 @@
               "signal": "insufficient_data"
             },
             {
-              "feature": "public_decision",
-              "samples": 19,
+              "feature": "reader_need:public_interest",
+              "samples": 34,
               "reachMedian": 128,
               "lift": 0.992,
               "signal": "neutral"
             },
             {
-              "feature": "reader_need:public_interest",
-              "samples": 33,
-              "reachMedian": 128,
-              "lift": 0.992,
+              "feature": "public_decision",
+              "samples": 20,
+              "reachMedian": 126,
+              "lift": 0.977,
               "signal": "neutral"
             },
             {
@@ -914,6 +914,13 @@
               "samples": 1,
               "reachMedian": 124,
               "lift": 0.961,
+              "signal": "insufficient_data"
+            },
+            {
+              "feature": "event:political_statement",
+              "samples": 1,
+              "reachMedian": 120,
+              "lift": 0.93,
               "signal": "insufficient_data"
             },
             {
@@ -937,7 +944,7 @@
             "shareRateMedian": 0
           },
           "flash": {
-            "samples": 115,
+            "samples": 117,
             "reachMedian": 129,
             "normalizedWatchRatioMedian": 0.5088,
             "savedRateMedian": 0,
@@ -953,25 +960,25 @@
         },
         "category": {
           "issue": {
-            "samples": 142,
-            "reachMedian": 176.5,
-            "normalizedWatchRatioMedian": 0.5075,
+            "samples": 143,
+            "reachMedian": 176,
+            "normalizedWatchRatioMedian": 0.5105999999999999,
             "savedRateMedian": 0,
             "shareRateMedian": 0
           },
           "economy": {
-            "samples": 139,
-            "reachMedian": 145,
-            "normalizedWatchRatioMedian": 0.51265,
+            "samples": 140,
+            "reachMedian": 144.5,
+            "normalizedWatchRatioMedian": 0.5088,
             "savedRateMedian": 0,
             "shareRateMedian": 0
           }
         },
         "image": {
           "web": {
-            "samples": 121,
+            "samples": 122,
             "reachMedian": 144,
-            "normalizedWatchRatioMedian": 0.5206500000000001,
+            "normalizedWatchRatioMedian": 0.5165,
             "savedRateMedian": 0,
             "shareRateMedian": 0
           },
@@ -983,9 +990,9 @@
             "shareRateMedian": 0
           },
           "library": {
-            "samples": 145,
-            "reachMedian": 152,
-            "normalizedWatchRatioMedian": 0.4117,
+            "samples": 146,
+            "reachMedian": 151.5,
+            "normalizedWatchRatioMedian": 0.41825,
             "savedRateMedian": 0,
             "shareRateMedian": 0
           }
@@ -999,7 +1006,7 @@
             "shareRateMedian": 0
           },
           "discovery-funnel-v3": {
-            "samples": 97,
+            "samples": 99,
             "reachMedian": 128,
             "normalizedWatchRatioMedian": 0.5088,
             "savedRateMedian": 0,
@@ -2000,7 +2007,7 @@
       }
     },
     "7d": {
-      "sampleCount": 307,
+      "sampleCount": 308,
       "excludedLateBackfills": 43,
       "categories": {
         "economy": {
@@ -2454,20 +2461,20 @@
         },
         "issue": {
           "status": "ready",
-          "samples": 154,
-          "learningSamples": 36,
+          "samples": 155,
+          "learningSamples": 37,
           "legacyReportOnlySamples": 118,
           "minimumSamples": 10,
           "metrics": {
-            "viewsMedian": 334.5,
-            "reachMedian": 255.5,
+            "viewsMedian": 334,
+            "reachMedian": 255,
             "savedRateMedian": 0,
             "shareRateMedian": 0,
-            "positiveSaveOrShareRate": 38.31,
-            "utilitySamples": 154,
-            "engagementRateMedian": 2.395,
-            "averageWatchTimeMedian": 3423.5,
-            "normalizedWatchRatioMedian": 0.5325
+            "positiveSaveOrShareRate": 38.06,
+            "utilitySamples": 155,
+            "engagementRateMedian": 2.42,
+            "averageWatchTimeMedian": 3437,
+            "normalizedWatchRatioMedian": 0.5588
           },
           "winners": [
             {
@@ -2837,23 +2844,23 @@
             },
             {
               "feature": "concrete_number",
-              "samples": 34,
+              "samples": 35,
               "reachMedian": 140,
               "lift": 1,
               "signal": "neutral"
             },
             {
               "feature": "event:general",
-              "samples": 36,
+              "samples": 37,
               "reachMedian": 140,
               "lift": 1,
               "signal": "neutral"
             },
             {
               "feature": "reader_need:public_interest",
-              "samples": 27,
-              "reachMedian": 140,
-              "lift": 1,
+              "samples": 28,
+              "reachMedian": 138,
+              "lift": 0.986,
               "signal": "neutral"
             },
             {
@@ -2898,9 +2905,9 @@
             "shareRateMedian": 0
           },
           "flash": {
-            "samples": 99,
+            "samples": 100,
             "reachMedian": 136,
-            "normalizedWatchRatioMedian": 0.504,
+            "normalizedWatchRatioMedian": 0.5051,
             "savedRateMedian": 0,
             "shareRateMedian": 0
           },
@@ -2921,9 +2928,9 @@
         },
         "category": {
           "issue": {
-            "samples": 154,
-            "reachMedian": 255.5,
-            "normalizedWatchRatioMedian": 0.5325,
+            "samples": 155,
+            "reachMedian": 255,
+            "normalizedWatchRatioMedian": 0.5588,
             "savedRateMedian": 0,
             "shareRateMedian": 0
           },
@@ -2951,9 +2958,9 @@
             "shareRateMedian": 0
           },
           "library": {
-            "samples": 142,
-            "reachMedian": 159,
-            "normalizedWatchRatioMedian": 0.4135,
+            "samples": 143,
+            "reachMedian": 158,
+            "normalizedWatchRatioMedian": 0.427,
             "savedRateMedian": 0,
             "shareRateMedian": 0
           }
@@ -2967,9 +2974,9 @@
             "shareRateMedian": 0
           },
           "discovery-funnel-v3": {
-            "samples": 90,
-            "reachMedian": 132.5,
-            "normalizedWatchRatioMedian": 0.49620000000000003,
+            "samples": 91,
+            "reachMedian": 132,
+            "normalizedWatchRatioMedian": 0.5007,
             "savedRateMedian": 0,
             "shareRateMedian": 0
           }
@@ -2985,14 +2992,14 @@
     "periodDays": 14,
     "snapshots": 27,
     "first": {
-      "collectedAt": "2026-11-21T12:09:30.379Z",
-      "followers": 338
+      "collectedAt": "2026-11-21T21:30:15.831Z",
+      "followers": 339
     },
     "latest": {
-      "collectedAt": "2026-12-05T03:22:27.013Z",
+      "collectedAt": "2026-12-05T12:57:48.745Z",
       "followers": 340
     },
-    "netChange": 2,
+    "netChange": 1,
     "attribution": "deduplicated_14d_account_snapshots_not_summed_post_deltas"
   },
   "successCriteria": {
@@ -3000,19 +3007,19 @@
     "economyReachMedian": {
       "target": 300,
       "minimumSamples": 10,
-      "samples": 54,
+      "samples": 55,
       "value": 127
     },
     "issueReachMedian": {
       "target": 300,
       "minimumSamples": 10,
-      "samples": 43,
+      "samples": 44,
       "value": 129
     },
     "flashWatchRatio": {
       "target": 0.5,
       "minimumSamples": 10,
-      "samples": 97,
+      "samples": 99,
       "value": 0.5088
     },
     "explainWatchRatio": {
@@ -3025,12 +3032,12 @@
     "positiveSaveOrShareRate": {
       "target": 20,
       "minimumSamples": 20,
-      "samples": 97,
-      "value": 15.46
+      "samples": 99,
+      "value": 15.15
     },
     "followerNetChange14d": {
       "target": 1,
-      "value": 2
+      "value": 1
     },
     "qualityIncidents": {
       "target": 0,
